@@ -1,0 +1,121 @@
+<!-- ================================================== -->
+<!-- SECTION 9: 3 quote testimonial cards                -->
+<!-- Source: section-rinuiaAbdD2                         -->
+<!-- ================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  .lps-s9, .lps-s9 * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .lps-s9 {
+    width: 100%;
+    background: #ffffff;
+    padding: 60px 0;
+  }
+  .lps-s9-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  .lps-s9-headline {
+    font-family: 'Poppins', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #1A2129;
+    text-align: center;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .lps-s9-sub {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #4a5568;
+    text-align: center;
+    margin-bottom: 36px;
+  }
+  .lps-s9-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+  }
+  .lps-s9-card {
+    background: #f5f5f5;
+    padding: 32px 28px;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 4px solid #038435;
+  }
+  .lps-s9-stars {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    margin-bottom: 18px;
+  }
+  .lps-s9-stars span { color: #FBBC05; font-size: 22px; }
+  .lps-s9-quote {
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: #1A2129;
+    line-height: 1.25;
+    margin-bottom: 14px;
+  }
+  .lps-s9-body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #4a5568;
+    line-height: 1.55;
+    margin-bottom: 18px;
+  }
+  .lps-s9-author {
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #038435;
+  }
+
+  @media (max-width: 480px) {
+    .lps-s9 { padding: 40px 0; }
+    .lps-s9-inner { padding: 0 10px; }
+    .lps-s9-headline { font-size: 28px; }
+    .lps-s9-sub { font-size: 16px; margin-bottom: 24px; }
+    .lps-s9-grid { grid-template-columns: 1fr; gap: 16px; }
+  }
+</style>
+
+<div class="lps-s9">
+  <div class="lps-s9-inner">
+
+    <h2 class="lps-s9-headline">More <span class="dtr-city">Sacramento</span> Homeowners Speak Up</h2>
+    <p class="lps-s9-sub">Honest reviews from real customers across the <span class="dtr-city">Sacramento</span> area</p>
+
+    <div class="lps-s9-grid">
+
+      <div class="lps-s9-card">
+        <div class="lps-s9-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="lps-s9-quote">"Their Quote Was Very Fair"</div>
+        <div class="lps-s9-body">Their quote was very fair and they came out just a few days later and removed the limb. You only know they've been to your house because the job is done. The clean up is fantastic.</div>
+        <div class="lps-s9-author">— Carol W., Sacramento</div>
+      </div>
+
+      <div class="lps-s9-card">
+        <div class="lps-s9-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="lps-s9-quote">"Worked With Our Insurance"</div>
+        <div class="lps-s9-body">George and his crew were excellent when we had an emergency on a holiday. They provided timely care and kept us updated the whole time, and worked directly with our insurance — taking the pressure off us. Can't recommend George Salinas enough.</div>
+        <div class="lps-s9-author">— Elizabeth H., Elk Grove</div>
+      </div>
+
+      <div class="lps-s9-card">
+        <div class="lps-s9-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="lps-s9-quote">"Best Pricing in Sacramento"</div>
+        <div class="lps-s9-body">A storm came through and broke a large portion of my tree off, leaving a chunk I had to remove as well. George understood my circumstances and made sure I got the best pricing in Sacramento. Highly recommend.</div>
+        <div class="lps-s9-author">— Carly S., Roseville</div>
+      </div>
+
+    </div>
+
+  </div>
+</div>

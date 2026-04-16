@@ -1,0 +1,65 @@
+<!-- ================================================== -->
+<!-- SECTION 11: Orange feature strip                    -->
+<!-- Source: section-sXH-_gty3aT                         -->
+<!-- ================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+  .lps-s11, .lps-s11 * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .lps-s11 {
+    width: 100%;
+    background: #F16625;
+    padding: 28px 0;
+  }
+  .lps-s11-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    align-items: center;
+  }
+  .lps-s11-feature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .lps-s11-feature i {
+    font-size: 28px;
+  }
+
+  @media (max-width: 480px) {
+    .lps-s11 { padding: 18px 0; }
+    .lps-s11-inner {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 16px;
+      padding: 0 16px;
+      max-width: 100%;
+    }
+    .lps-s11-feature {
+      font-size: 16px;
+      justify-content: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+    .lps-s11-feature i { font-size: 20px; }
+  }
+</style>
+
+<div class="lps-s11">
+  <div class="lps-s11-inner">
+    <div class="lps-s11-feature"><i class="fa-solid fa-bolt"></i><span>Fast, Free Quotes</span></div>
+    <div class="lps-s11-feature"><i class="fa-regular fa-calendar"></i><span>Easy Scheduling</span></div>
+    <div class="lps-s11-feature"><i class="fa-regular fa-clock"></i><span>Quick Turnaround</span></div>
+    <div class="lps-s11-feature"><i class="fa-regular fa-trash-can"></i><span>Cleanup Included</span></div>
+  </div>
+</div>

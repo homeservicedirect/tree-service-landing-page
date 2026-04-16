@@ -1,0 +1,260 @@
+<!-- ================================================== -->
+<!-- SECTION 3: Trust strip (desktop) / Testimonials (mobile) -->
+<!-- Source: section-mUQvXstf8D / section-Pif0-ZFiKN     -->
+<!-- ================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&family=Inter:wght@400&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+  .lps-s3, .lps-s3 * { box-sizing: border-box; margin: 0; padding: 0; }
+  .lps-s3 img { display: block; max-width: 100%; }
+  .lps-s3 a { text-decoration: none; color: inherit; }
+
+  .lps-s3 { width: 100%; }
+
+  /* ============================================
+     DESKTOP — green trust strip
+     section-mUQvXstf8D 1500x135 bg #038435
+     ============================================ */
+  .lps-s3-desktop {
+    background: #038435;
+    padding: 20px 0;
+  }
+  .lps-s3-desktop-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+  }
+  .lps-s3-feature {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: #ffffff;
+  }
+  .lps-s3-feature img {
+    width: 66px;
+    height: 66px;
+    flex-shrink: 0;
+    object-fit: contain;
+  }
+  .lps-s3-feature-text {
+    flex: 1;
+  }
+  .lps-s3-feature-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+    white-space: nowrap;
+  }
+  .lps-s3-feature-sub {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1.3;
+  }
+
+  .lps-s3-mobile { display: none; }
+
+  /* ============================================
+     MOBILE — testimonials section
+     section-Pif0-ZFiKN 390x1269 bg #f5f5f5
+     ============================================ */
+  @media (max-width: 480px) {
+    .lps-s3-desktop {
+      display: block;
+      padding: 16px 0;
+    }
+    .lps-s3-desktop-inner {
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      padding: 0 8px;
+      max-width: 100%;
+      margin: 0 auto;
+    }
+    .lps-s3-feature {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+    .lps-s3-feature img { width: 36px; height: 36px; margin: 0; }
+    .lps-s3-feature-text { text-align: center; }
+    .lps-s3-feature-title {
+      font-size: 14px !important;
+      white-space: normal !important;
+      margin-bottom: 2px;
+      line-height: 1.2;
+    }
+    .lps-s3-feature-sub { display: none; }
+    .lps-s3-mobile { display: none !important; }
+    .lps-s3-mobile-old {
+      display: block;
+      background: #f5f5f5;
+      padding: 20px 10px;
+      text-align: center;
+    }
+    .lps-s3-mobile-stars {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      margin-bottom: 14px;
+    }
+    .lps-s3-mobile-stars span {
+      color: #FBBF24;
+      font-size: 22px;
+    }
+    .lps-s3-mobile-headline {
+      font-family: 'Poppins', sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: #1A2129;
+      line-height: 1.3;
+      margin-bottom: 22px;
+    }
+    .lps-s3-mobile-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .lps-s3-mobile-card {
+      background: #ffffff;
+      padding: 22px 18px;
+      border-radius: 4px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .lps-s3-mobile-card-stars {
+      display: flex;
+      justify-content: center;
+      gap: 3px;
+      margin-bottom: 12px;
+    }
+    .lps-s3-mobile-card-stars span {
+      color: #FBBF24;
+      font-size: 18px;
+    }
+    .lps-s3-mobile-card-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #1A2129;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+    .lps-s3-mobile-card-quote {
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+      font-weight: 400;
+      color: #4a5568;
+      line-height: 1.45;
+      margin-bottom: 12px;
+    }
+    .lps-s3-mobile-card-author {
+      font-family: 'Poppins', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #1A2129;
+    }
+    .lps-s3-mobile-cta {
+      display: block;
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto 8px;
+      padding: 18px 20px;
+      background: #F16625;
+      color: #ffffff !important;
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      line-height: 1;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+    }
+    .lps-s3-mobile-fineprint {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+  }
+</style>
+
+<div class="lps-s3">
+
+  <!-- DESKTOP -->
+  <div class="lps-s3-desktop">
+    <div class="lps-s3-desktop-inner">
+      <div class="lps-s3-feature">
+        <img src="assets/images/trust-local-business.png" alt="">
+        <div class="lps-s3-feature-text">
+          <div class="lps-s3-feature-title">Local Small Business</div>
+          <div class="lps-s3-feature-sub">In <span class="dtr-city">Sacramento</span>, CA for over 25+ years</div>
+        </div>
+      </div>
+      <div class="lps-s3-feature">
+        <img src="assets/images/trust-certified-arborists.png" alt="">
+        <div class="lps-s3-feature-text">
+          <div class="lps-s3-feature-title">Certified Arborists</div>
+          <div class="lps-s3-feature-sub">ISA® Certified California Arborists</div>
+        </div>
+      </div>
+      <div class="lps-s3-feature">
+        <img src="assets/images/trust-fast-quotes.png" alt="">
+        <div class="lps-s3-feature-text">
+          <div class="lps-s3-feature-title">Fast, Free Quotes</div>
+          <div class="lps-s3-feature-sub">Get a Quote in 24-Hours or Less</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE — Testimonials -->
+  <div class="lps-s3-mobile">
+    <div class="lps-s3-mobile-stars">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+    </div>
+    <h2 class="lps-s3-mobile-headline">Trusted By 1,000+<br>California Homeowners</h2>
+
+    <div class="lps-s3-mobile-cards">
+
+      <div class="lps-s3-mobile-card">
+        <div class="lps-s3-mobile-card-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="lps-s3-mobile-card-title">"Fast &amp; Reliable"</div>
+        <div class="lps-s3-mobile-card-quote">"Fast and reliable! They removed a massive branch from my roof after a storm the same day!"</div>
+        <div class="lps-s3-mobile-card-author">- Danyal S.</div>
+      </div>
+
+      <div class="lps-s3-mobile-card">
+        <div class="lps-s3-mobile-card-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="lps-s3-mobile-card-title">"They Cleaned Everything"</div>
+        <div class="lps-s3-mobile-card-quote">"They were very quick &amp; efficient. After the stump was grinded they cleaned up everything!"</div>
+        <div class="lps-s3-mobile-card-author">- Kim W.</div>
+      </div>
+
+      <div class="lps-s3-mobile-card">
+        <div class="lps-s3-mobile-card-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+        <div class="lps-s3-mobile-card-title">"Helped With Insurance"</div>
+        <div class="lps-s3-mobile-card-quote">"Eddie was a wonderful advocate for me with my insurance &amp; helped me navigate a two month process."</div>
+        <div class="lps-s3-mobile-card-author">- Erica C.</div>
+      </div>
+
+    </div>
+
+    <button class="lps-s3-mobile-cta">GET A FREE QUOTE TODAY</button>
+    <div class="lps-s3-mobile-fineprint">100% Free estimate. No obligation. No card required.</div>
+  </div>
+
+</div>

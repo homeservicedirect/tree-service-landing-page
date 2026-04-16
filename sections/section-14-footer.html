@@ -1,0 +1,105 @@
+<!-- ================================================== -->
+<!-- SECTION 14: Footer legal                            -->
+<!-- Source: section-TgDusIFYmHY                         -->
+<!-- ================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+
+<style>
+  .lps-s14, .lps-s14 * { box-sizing: border-box; margin: 0; padding: 0; }
+  .lps-s14 a { text-decoration: none; }
+
+  .lps-s14 {
+    width: 100%;
+    background: #1A2129;
+    padding: 28px 20px 32px;
+    text-align: center;
+  }
+  .lps-s14-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1.5;
+  }
+  .lps-s14-inner a {
+    color: #9FD4A3;
+  }
+
+  @media (max-width: 480px) {
+    .lps-s14 { padding: 22px 16px 26px; }
+    .lps-s14-inner { font-size: 14px; }
+  }
+</style>
+
+<div class="lps-s14">
+  <div class="lps-s14-inner">
+    State Contractors License #739475 &nbsp;|&nbsp; Certified Arborist #968<br>
+    © 2026 All Rights Reserved | George Salinas Tree Service
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- DYNAMIC TEXT REPLACEMENT — ?city=Roseville etc.              -->
+<!-- Replaces every <span class="dtr-city">Sacramento</span>      -->
+<!-- with the URL ?city= value, properly capitalized.             -->
+<!-- ============================================================ -->
+<script>
+// Smart scroll: any href="#top-form" jumps to whichever form (desktop or mobile) is visible
+(function () {
+  function smoothScrollToForm() {
+    var desktop = document.getElementById('top-form');
+    var mobile = document.getElementById('top-form-mobile');
+    var target = null;
+    if (desktop && desktop.offsetParent !== null) target = desktop;
+    else if (mobile && mobile.offsetParent !== null) target = mobile;
+    else target = desktop || mobile;
+    if (!target) return;
+    var y = target.getBoundingClientRect().top + window.scrollY - 70;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href="#top-form"]');
+    if (!a) return;
+    e.preventDefault();
+    smoothScrollToForm();
+    var firstInput = (document.getElementById('top-form') || document.getElementById('top-form-mobile') || {}).querySelector
+      ? (document.getElementById('top-form') || document.getElementById('top-form-mobile')).querySelector('input')
+      : null;
+    if (firstInput) setTimeout(function () { firstInput.focus({ preventScroll: true }); }, 600);
+  });
+})();
+
+(function () {
+  function getCityFromUrl() {
+    var params = new URLSearchParams(window.location.search);
+    var raw = params.get('city') || params.get('utm_city') || params.get('location');
+    if (!raw) return null;
+    // Decode + clean
+    raw = decodeURIComponent(raw).replace(/[+_-]+/g, ' ').trim();
+    if (!raw) return null;
+    // Title case each word
+    return raw.replace(/\w\S*/g, function (w) {
+      return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+    });
+  }
+  function replaceCity() {
+    var city = getCityFromUrl();
+    if (!city) return;
+    document.querySelectorAll('.dtr-city').forEach(function (el) {
+      el.textContent = city;
+    });
+    // Update the page <title> too if it contains "Sacramento"
+    if (document.title.indexOf('Sacramento') !== -1) {
+      document.title = document.title.replace(/Sacramento/g, city);
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', replaceCity);
+  } else {
+    replaceCity();
+  }
+})();
+</script>

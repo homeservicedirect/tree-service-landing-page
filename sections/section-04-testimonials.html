@@ -1,0 +1,453 @@
+<!-- ================================================== -->
+<!-- SECTION 4: Google-style Reviews (desktop + mobile) -->
+<!-- ================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  .lps-s4, .lps-s4 * { box-sizing: border-box; margin: 0; padding: 0; }
+  .lps-s4 img { display: block; max-width: 100%; }
+
+  .lps-s4 {
+    width: 100%;
+    background: #f5f5f5;
+    padding: 50px 0 30px;
+  }
+  .lps-s4-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header w/ Google logo + 4.9 stars + total reviews */
+  .lps-s4-google-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 30px;
+  }
+  .lps-s4-google-inline {
+    font-family: 'Poppins', sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+    color: #1A2129;
+    display: inline-flex;
+    align-items: center;
+    line-height: 1;
+  }
+  .lps-s4-google-inline .g-blue { color: #4285F4; font-weight: 700; }
+  .lps-s4-google-inline .g-red { color: #EA4335; font-weight: 700; }
+  .lps-s4-google-inline .g-yellow { color: #FBBC05; font-weight: 700; }
+  .lps-s4-google-inline .g-green { color: #34A853; font-weight: 700; }
+  .lps-s4-rating-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Poppins', sans-serif;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .lps-s4-rating-num {
+    font-size: 30px;
+    font-weight: 700;
+    color: #1A2129;
+    line-height: 1;
+  }
+  .lps-s4-rating-stars {
+    display: inline-flex;
+    gap: 2px;
+  }
+  .lps-s4-rating-stars span { color: #FBBC05; font-size: 26px; line-height: 1; }
+  .lps-s4-rating-count {
+    font-family: 'Roboto', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #1A2129;
+    margin-top: 10px;
+    text-align: center;
+  }
+  .lps-s4-rating-count strong { color: #1A2129; font-weight: 700; }
+
+  /* Cards grid */
+  .lps-s4-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+  .lps-s4-card {
+    background: #ffffff;
+    padding: 22px 22px 24px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .lps-s4-card-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .lps-s4-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1;
+  }
+  .lps-s4-avatar.av-1 { background: #DB4437; }
+  .lps-s4-avatar.av-2 { background: #0F9D58; }
+  .lps-s4-avatar.av-3 { background: #4285F4; }
+  .lps-s4-avatar.av-4 { background: #F4B400; }
+  .lps-s4-avatar.av-5 { background: #AB47BC; }
+  .lps-s4-avatar.av-6 { background: #00ACC1; }
+  .lps-s4-author-block {
+    flex: 1;
+    min-width: 0;
+  }
+  .lps-s4-author-name {
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #1A2129;
+    line-height: 1.2;
+  }
+  .lps-s4-author-meta {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    color: #5f6368;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .lps-s4-author-meta .local-guide {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+  }
+  .lps-s4-author-meta .local-guide::before {
+    content: '◆';
+    color: #1A73E8;
+    font-size: 10px;
+  }
+  .lps-s4-card-stars-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .lps-s4-card-stars {
+    display: inline-flex;
+    gap: 1px;
+  }
+  .lps-s4-card-stars span { color: #FBBC05; font-size: 16px; line-height: 1; }
+  .lps-s4-card-date {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    color: #5f6368;
+  }
+  .lps-s4-card-quote {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #1A2129;
+    line-height: 1.5;
+  }
+  .lps-s4-google-icon {
+    width: 18px;
+    height: 18px;
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+
+  /* CTA below cards */
+  .lps-s4-cta-wrap {
+    text-align: center;
+    margin-top: 28px;
+  }
+  .lps-s4-cta {
+    display: inline-block;
+    background: #F16625;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    padding: 18px 50px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    line-height: 1;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+  }
+  .lps-s4-fineprint {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1A2129;
+    margin-top: 12px;
+  }
+
+  /* Carousel controls (mobile only) — centered, solid green */
+  .lps-s4-controls { display: none; }
+  @media (max-width: 480px) {
+    .lps-s4-controls {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      padding: 0;
+      margin: 20px 0 0;
+    }
+    .lps-s4-arrows {
+      display: inline-flex;
+      gap: 16px;
+    }
+    .lps-s4-arrow {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: none;
+      background: #038435;
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(3,132,53,0.3);
+      transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+      padding: 0;
+    }
+    .lps-s4-arrow svg { width: 20px; height: 20px; display: block; }
+    .lps-s4-arrow:hover { background: #026429; box-shadow: 0 6px 16px rgba(3,132,53,0.4); }
+    .lps-s4-arrow:active { transform: scale(0.92); }
+    .lps-s4-arrow:disabled { background: #d1d5db; color: #9ca3af; box-shadow: none; cursor: default; }
+    .lps-s4-dots {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .lps-s4-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #d0d0d0;
+      transition: background 0.25s ease, transform 0.25s ease;
+    }
+    .lps-s4-dot.is-active {
+      background: #038435;
+      transform: scale(1.3);
+    }
+  }
+  @media (max-width: 480px) {
+    .lps-s4 { padding: 36px 0 24px; }
+    .lps-s4-inner { padding: 0 10px; }
+    .lps-s4-google-header {
+      margin: 0 12px 26px;
+      padding: 22px 18px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      gap: 10px;
+      text-align: center;
+    }
+    .lps-s4-google-inline { font-size: 28px; }
+    .lps-s4-rating-row { gap: 12px; flex-direction: column; }
+    .lps-s4-rating-num {
+      font-size: 56px;
+      letter-spacing: -1px;
+    }
+    .lps-s4-rating-stars span { font-size: 32px; }
+    .lps-s4-rating-count {
+      font-size: 15px;
+      line-height: 1.45;
+      margin-top: 6px;
+      max-width: 280px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    /* Carousel: horizontal scroll-snap */
+    .lps-s4-cards {
+      display: flex;
+      grid-template-columns: none;
+      gap: 14px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 6px 14px;
+      margin: 0 -10px;
+      scrollbar-width: none;
+    }
+    .lps-s4-cards::-webkit-scrollbar { display: none; }
+    .lps-s4 { overflow: hidden; }
+    .lps-s4-card {
+      flex: 0 0 86%;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+    }
+    .lps-s4-card { padding: 20px 20px 22px; }
+    .lps-s4-avatar { width: 48px; height: 48px; font-size: 22px; }
+    .lps-s4-author-name { font-size: 17px; }
+    .lps-s4-author-meta { font-size: 14px; }
+    .lps-s4-author-meta .local-guide::before { font-size: 12px; }
+    .lps-s4-card-stars span { font-size: 18px; }
+    .lps-s4-card-date { font-size: 14px; }
+    .lps-s4-card-quote { font-size: 16px; line-height: 1.55; }
+    .lps-s4-cta { font-size: 17px; padding: 17px 30px; width: 100%; max-width: 360px; }
+    .lps-s4-cta-wrap { margin-top: 22px; }
+  }
+</style>
+
+<div class="lps-s4">
+  <div class="lps-s4-inner">
+
+    <div class="lps-s4-google-header">
+      <div class="lps-s4-rating-row">
+        <span class="lps-s4-google-inline">
+          <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span>
+        </span>
+        <span class="lps-s4-rating-num">4.9</span>
+        <span class="lps-s4-rating-stars">
+          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+        </span>
+      </div>
+      <div class="lps-s4-rating-count">
+        Based on <strong>250+ reviews</strong> from verified Sacramento County homeowners
+      </div>
+    </div>
+
+    <div class="lps-s4-cards">
+
+      <div class="lps-s4-card">
+        <div class="lps-s4-card-top">
+          <div class="lps-s4-avatar av-1">D</div>
+          <div class="lps-s4-author-block">
+            <div class="lps-s4-author-name">Danyal Saeed</div>
+            <div class="lps-s4-author-meta">
+              <span class="local-guide">Local Guide</span>
+              <span>· 14 reviews</span>
+            </div>
+          </div>
+          <svg class="lps-s4-google-icon" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3c-1.6 4.6-6 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 16.1 19 13 24 13c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2c-2 1.4-4.5 2.2-7.2 2.2-5.3 0-9.7-3.4-11.3-8L6.1 33c3.3 6.4 9.9 11 17.9 11z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2c-.4.4 6.6-4.8 6.6-14.8 0-1.3-.1-2.4-.4-3.5z"/></svg>
+        </div>
+        <div class="lps-s4-card-stars-row">
+          <span class="lps-s4-card-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span>
+          <span class="lps-s4-card-date">2 weeks ago</span>
+        </div>
+        <div class="lps-s4-card-quote">Fast and reliable! They removed a massive branch from my roof after a storm the same day I called. Crew was professional, quoted upfront, and cleaned up like they were never there. Would 100% use again.</div>
+      </div>
+
+      <div class="lps-s4-card">
+        <div class="lps-s4-card-top">
+          <div class="lps-s4-avatar av-2">K</div>
+          <div class="lps-s4-author-block">
+            <div class="lps-s4-author-name">Kim Wallace</div>
+            <div class="lps-s4-author-meta">
+              <span>8 reviews · 2 photos</span>
+            </div>
+          </div>
+          <svg class="lps-s4-google-icon" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3c-1.6 4.6-6 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 16.1 19 13 24 13c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2c-2 1.4-4.5 2.2-7.2 2.2-5.3 0-9.7-3.4-11.3-8L6.1 33c3.3 6.4 9.9 11 17.9 11z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2c-.4.4 6.6-4.8 6.6-14.8 0-1.3-.1-2.4-.4-3.5z"/></svg>
+        </div>
+        <div class="lps-s4-card-stars-row">
+          <span class="lps-s4-card-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span>
+          <span class="lps-s4-card-date">a month ago</span>
+        </div>
+        <div class="lps-s4-card-quote">They were very quick &amp; efficient. After the stump was grinded down they cleaned up everything — even raked the leaves. Honest pricing, no surprises. Highly recommend George Salinas Tree Service.</div>
+      </div>
+
+      <div class="lps-s4-card">
+        <div class="lps-s4-card-top">
+          <div class="lps-s4-avatar av-3">E</div>
+          <div class="lps-s4-author-block">
+            <div class="lps-s4-author-name">Erica Carrillo</div>
+            <div class="lps-s4-author-meta">
+              <span class="local-guide">Local Guide</span>
+              <span>· 32 reviews</span>
+            </div>
+          </div>
+          <svg class="lps-s4-google-icon" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3c-1.6 4.6-6 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 16.1 19 13 24 13c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2c-2 1.4-4.5 2.2-7.2 2.2-5.3 0-9.7-3.4-11.3-8L6.1 33c3.3 6.4 9.9 11 17.9 11z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2c-.4.4 6.6-4.8 6.6-14.8 0-1.3-.1-2.4-.4-3.5z"/></svg>
+        </div>
+        <div class="lps-s4-card-stars-row">
+          <span class="lps-s4-card-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span>
+          <span class="lps-s4-card-date">3 weeks ago</span>
+        </div>
+        <div class="lps-s4-card-quote">George was a wonderful advocate with my insurance company &amp; helped me navigate a two month claim process. The whole crew is licensed, insured, and incredibly knowledgeable. Truly the best in Sacramento.</div>
+      </div>
+
+    </div>
+
+    <!-- Mobile carousel controls (arrows + dots) -->
+    <div class="lps-s4-controls">
+      <div class="lps-s4-arrows">
+        <button type="button" class="lps-s4-arrow lps-s4-arrow-prev" aria-label="Previous review">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <button type="button" class="lps-s4-arrow lps-s4-arrow-next" aria-label="Next review">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="lps-s4-dots">
+        <span class="lps-s4-dot is-active" data-i="0"></span>
+        <span class="lps-s4-dot" data-i="1"></span>
+        <span class="lps-s4-dot" data-i="2"></span>
+      </div>
+    </div>
+
+    <div class="lps-s4-cta-wrap">
+      <a class="lps-s4-cta" href="#top-form">GET MY FREE ESTIMATE</a>
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  var cards = document.querySelector('.lps-s4-cards');
+  if (!cards) return;
+  var prevBtn = document.querySelector('.lps-s4-arrow-prev');
+  var nextBtn = document.querySelector('.lps-s4-arrow-next');
+  var dots = document.querySelectorAll('.lps-s4-dot');
+  var cardEls = cards.querySelectorAll('.lps-s4-card');
+  var total = cardEls.length;
+
+  function getCurrent() {
+    var sl = cards.scrollLeft;
+    var w = cardEls[0].getBoundingClientRect().width + 14; // gap
+    return Math.round(sl / w);
+  }
+  function scrollTo(i) {
+    if (i < 0) i = 0;
+    if (i > total - 1) i = total - 1;
+    var w = cardEls[0].getBoundingClientRect().width + 14;
+    cards.scrollTo({ left: i * w, behavior: 'smooth' });
+  }
+  function updateUi() {
+    var i = getCurrent();
+    dots.forEach(function (d, idx) {
+      d.classList.toggle('is-active', idx === i);
+    });
+    if (prevBtn) prevBtn.disabled = i === 0;
+    if (nextBtn) nextBtn.disabled = i >= total - 1;
+  }
+  prevBtn && prevBtn.addEventListener('click', function () { scrollTo(getCurrent() - 1); });
+  nextBtn && nextBtn.addEventListener('click', function () { scrollTo(getCurrent() + 1); });
+  dots.forEach(function (d, idx) {
+    d.style.cursor = 'pointer';
+    d.addEventListener('click', function () { scrollTo(idx); });
+  });
+  cards.addEventListener('scroll', function () {
+    clearTimeout(cards._t);
+    cards._t = setTimeout(updateUi, 80);
+  });
+  updateUi();
+})();
+</script>

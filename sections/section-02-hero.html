@@ -1,0 +1,527 @@
+<!-- ================================================== -->
+<!-- SECTION 2: HERO with form (desktop) / CTAs (mobile) -->
+<!-- Source: section-ksHm7wQ0Yw / section-eKVPi1DdMv     -->
+<!-- ================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&family=Inter:wght@300;400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+  .lps-s2, .lps-s2 * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  .lps-s2 img { display: block; max-width: 100%; }
+  .lps-s2 a { text-decoration: none; color: inherit; }
+  .lps-s2 ul { list-style: none; }
+
+  .lps-s2 {
+    width: 100%;
+    background-image: url('assets/images/hero-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    position: relative;
+  }
+  /* KC Tree Care–style angled gradient overlay: exact match
+     gradient(113deg, black 43%, transparent 65%) at opacity 0.6 */
+  .lps-s2::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(113deg, rgb(0,0,0) 45%, rgba(0,0,0,0) 68%);
+    opacity: 0.7;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .lps-s2-desktop, .lps-s2-mobile { position: relative; z-index: 2; }
+
+  /* ============================================
+     DESKTOP LAYOUT — tightened padding
+     ============================================ */
+  .lps-s2-desktop {
+    padding: 0;
+  }
+  .lps-s2-desktop-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 40px 20px 30px;
+    display: grid;
+    grid-template-columns: 1fr 500px;
+    gap: 30px;
+    align-items: stretch;
+  }
+
+  .lps-s2-left {
+    color: #ffffff;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .lps-s2-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: flex-start;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    background: #E8743A;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    padding: 11px 20px;
+    border-radius: 4px;
+    margin-bottom: 24px;
+  }
+  .lps-s2-eyebrow i { font-size: 16px; color: #FBBF24; }
+
+  .lps-s2-h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.1;
+    margin-bottom: 22px;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.35);
+  }
+  .lps-s2-h1 .save {
+    color: #5DD879;
+    display: block;
+    font-size: 42px;
+    font-weight: 700;
+    margin-top: 10px;
+    letter-spacing: -0.3px;
+    font-style: normal;
+  }
+
+  .lps-s2-bullets {
+    list-style: none;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .lps-s2-bullets li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #ffffff;
+    line-height: 1.4;
+    margin-bottom: 0;
+    text-shadow: 0 1px 8px rgba(0,0,0,0.3);
+  }
+  .lps-s2-bullets li i {
+    color: #05BD4D;
+    font-size: 22px;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+  .lps-s2-bullets .highlight {
+    color: #F6AD55;
+    font-weight: 700;
+  }
+
+  .lps-s2-badges {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 22px;
+  }
+  .lps-s2-badges img {
+    height: 63px;
+    width: auto;
+  }
+
+  /* Form card */
+  .lps-s2-form-card {
+    background: #ffffff;
+    padding: 22px 26px 24px;
+    border: 3px solid #038435;
+    border-radius: 4px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.22);
+  }
+  .lps-s2-form-trust {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #e5e7eb;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1A2129;
+    gap: 8px;
+  }
+  .lps-s2-form-trust > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    text-align: center;
+    line-height: 1.1;
+  }
+  .lps-s2-form-trust i {
+    color: #038435;
+    font-size: 26px;
+  }
+  .lps-s2-form-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #038435;
+    text-align: center;
+    line-height: 1.2;
+    margin-bottom: 18px;
+    letter-spacing: -0.3px;
+  }
+
+  /* GHL form placeholder — replace with the GHL form embed */
+  .lps-form-slot {
+    width: 100%;
+  }
+  .lps-s2-ph-form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .lps-s2-ph-form input,
+  .lps-s2-ph-form select {
+    width: 100%;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid #cccccc;
+    border-radius: 2px;
+    background: #ffffff;
+    box-shadow: inset 0 2px 3px #f0f0f0;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #6b7280;
+    outline: none;
+    text-transform: none;
+    letter-spacing: 0.5px;
+  }
+  .lps-s2-ph-form input::placeholder,
+  .lps-s2-ph-form select { color: #9ca3af; }
+  .lps-s2-ph-submit {
+    margin-top: 12px;
+    width: 100%;
+    height: 66px;
+    border: none;
+    border-radius: 4px;
+    background: #F16625;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    line-height: 1;
+    transition: filter 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 12px rgba(241,102,37,0.28);
+  }
+  .lps-s2-ph-submit:hover { filter: brightness(1.05); box-shadow: 0 6px 16px rgba(241,102,37,0.4); }
+  .lps-s2-ph-submit:hover { filter: brightness(1.05); }
+  .lps-s2-form-fineprint {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 12px;
+    color: #6b7280;
+    text-align: center;
+    margin-top: 8px;
+  }
+
+  .lps-s2-mobile { display: none; }
+
+  /* ============================================
+     MOBILE LAYOUT (≤480px) — section-eKVPi1DdMv 390x748
+     Solid dark background so the headline + bullets read clearly
+     ============================================ */
+  @media (max-width: 480px) {
+    .lps-s2::before {
+      background: rgba(0,0,0,0.72);
+      opacity: 1;
+    }
+    .lps-s2-desktop { display: none; }
+    .lps-s2-mobile {
+      display: block;
+      padding: 24px 8px 22px;
+      color: #ffffff;
+      text-align: center;
+    }
+    .lps-s2-mobile-logo {
+      margin-bottom: 14px;
+    }
+    .lps-s2-mobile-logo img {
+      width: 120px;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4));
+    }
+    /* Small trust strip */
+    .lps-s2-mobile-trust {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .lps-s2-mobile-trust-stars {
+      display: inline-flex;
+      gap: 1px;
+    }
+    .lps-s2-mobile-trust-stars span {
+      color: #FBBF24;
+      font-size: 20px;
+      line-height: 1;
+    }
+    .lps-s2-mobile-trust-text {
+      font-family: 'Poppins', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      color: #ffffff;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.4);
+    }
+    .lps-s2-mobile-eyebrow {
+      font-family: 'Poppins', sans-serif;
+      font-size: 38px;
+      font-weight: 700;
+      font-style: normal;
+      color: #ffffff;
+      line-height: 1.15;
+      margin-bottom: 12px;
+      padding: 0;
+      letter-spacing: -0.5px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+    .lps-s2-mobile-h1 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      color: #5DD879;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      padding: 0;
+      letter-spacing: -0.2px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+    .lps-s2-mobile-bullets {
+      list-style: none;
+      text-align: left;
+      max-width: 100%;
+      padding: 0 0 0 6px;
+      margin: 0 0 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .lps-s2-mobile-bullets li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 20px;
+      font-weight: 500;
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 0;
+      text-shadow: 0 1px 6px rgba(0,0,0,0.45);
+    }
+    .lps-s2-mobile-bullets li i {
+      flex-shrink: 0;
+      font-size: 19px;
+    }
+    .lps-s2-mobile-bullets li i {
+      color: #05BD4D;
+      font-size: 16px;
+      margin-top: 4px;
+      flex-shrink: 0;
+    }
+    /* MOBILE FORM CARD — edge-to-edge, minimal gutter */
+    .lps-s2-mobile-form-card {
+      background: #ffffff;
+      padding: 18px 8px 18px;
+      border: 3px solid #038435;
+      border-radius: 4px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+      margin: 4px 0 16px;
+      max-width: 100%;
+      text-align: center;
+    }
+    .lps-s2-mobile-form-title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 29px;
+      font-weight: 700;
+      color: #038435;
+      line-height: 1.15;
+      margin-bottom: 14px;
+      letter-spacing: 0;
+      white-space: nowrap;
+    }
+    .lps-s2-mobile-form-card .lps-s2-ph-form { gap: 10px; }
+    .lps-s2-mobile-form-card .lps-s2-ph-form input,
+    .lps-s2-mobile-form-card .lps-s2-ph-form select {
+      height: 46px;
+      font-size: 15px;
+    }
+    .lps-s2-mobile-form-card .lps-s2-ph-submit {
+      height: 62px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      margin-top: 10px;
+      line-height: 1;
+    }
+    .lps-s2-mobile-form-card .lps-s2-form-fineprint {
+      color: #1A2129;
+      font-weight: 500;
+      font-size: 12px;
+    }
+    .lps-s2-mobile-form-card .lps-s2-form-trust {
+      margin-top: 14px;
+      padding-top: 12px;
+      font-size: 14px;
+    }
+    .lps-s2-mobile-form-card .lps-s2-form-trust i { font-size: 22px; }
+    .lps-s2-mobile-cta-call {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto 16px;
+      padding: 20px 22px;
+      background: #F16625;
+      color: #ffffff !important;
+      font-family: 'Poppins', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      line-height: 1;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+    .lps-s2-mobile-cta-call i { font-size: 22px; }
+    .lps-s2-mobile-fineprint {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: #ffffff;
+      text-align: center;
+      margin: 6px 0 16px;
+    }
+  }
+</style>
+
+<div class="lps-s2">
+
+  <!-- ============================================ -->
+  <!-- DESKTOP                                       -->
+  <!-- ============================================ -->
+  <div class="lps-s2-desktop">
+    <div class="lps-s2-desktop-inner">
+
+      <!-- LEFT -->
+      <div class="lps-s2-left">
+        <div class="lps-s2-eyebrow"><i class="fa-solid fa-bolt"></i> Same-Day Estimates in <span class="dtr-city">Sacramento</span></div>
+        <h1 class="lps-s2-h1">
+          #1 Tree Service in <span class="dtr-city">Sacramento</span>
+          <span class="save">Fast, Affordable &amp; Trusted</span>
+        </h1>
+        <ul class="lps-s2-bullets">
+          <li><i class="fa-solid fa-circle-check"></i><span>Tree Removal, Trimming &amp; Stump Grinding</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span><span class="highlight">Same-Day Service</span> Available</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Licensed, Bonded &amp; Fully Insured</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>Clear, Upfront Pricing — No Hidden Fees</span></li>
+          <li><i class="fa-solid fa-circle-check"></i><span>25+ Years Serving <span class="dtr-city">Sacramento</span> Homeowners</span></li>
+        </ul>
+      </div>
+
+      <!-- RIGHT FORM CARD -->
+      <div class="lps-s2-form-card" id="top-form">
+        <h2 class="lps-s2-form-title">Request A FREE Estimate!</h2>
+
+        <!-- Drop your GHL form into this slot. The .lps-s2-ph-form below
+             is a VISUAL PLACEHOLDER for preview only — DELETE IT WHEN
+             YOU PASTE THE GHL FORM. -->
+        <div class="lps-form-slot">
+          <form class="lps-s2-ph-form" onsubmit="return false;">
+            <input type="text" placeholder="FIRST NAME">
+            <input type="text" placeholder="LAST NAME">
+            <select><option>TYPE OF SERVICE</option></select>
+            <input type="text" placeholder="CITY">
+            <input type="tel" placeholder="PHONE NUMBER">
+            <button type="button" class="lps-s2-ph-submit">Request A Call Back</button>
+            <div class="lps-s2-form-fineprint">100% Free. No Obligation. No Card Required.</div>
+          </form>
+        </div>
+        <div class="lps-s2-form-trust">
+          <div><i class="fa-solid fa-shield-halved"></i><span>Licensed</span></div>
+          <div><i class="fa-solid fa-house-circle-check"></i><span>Insured</span></div>
+          <div><i class="fa-solid fa-trophy"></i><span>BBB A+</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- MOBILE                                        -->
+  <!-- ============================================ -->
+  <div class="lps-s2-mobile">
+
+    <!-- Small trust strip — 5 stars + Trusted by 1,000+ -->
+    <div class="lps-s2-mobile-trust">
+      <span class="lps-s2-mobile-trust-stars">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+      </span>
+      <span class="lps-s2-mobile-trust-text">Trusted by 250+ Homeowners</span>
+    </div>
+
+    <div class="lps-s2-mobile-eyebrow"><span class="dtr-city">Sacramento</span>'s Top-Rated Tree Service</div>
+    <h1 class="lps-s2-mobile-h1">Fast, Affordable &amp; Trusted</h1>
+
+    <ul class="lps-s2-mobile-bullets">
+      <li><i class="fa-solid fa-circle-check"></i>Tree Removal, Trimming &amp; Pruning</li>
+      <li><i class="fa-solid fa-circle-check"></i>Same-Day Service Available</li>
+      <li><i class="fa-solid fa-circle-check"></i>Licensed, Bonded &amp; Fully Insured</li>
+      <li><i class="fa-solid fa-circle-check"></i>25+ Years Serving <span class="dtr-city">Sacramento</span></li>
+    </ul>
+
+    <!-- MOBILE FORM CARD -->
+    <div class="lps-s2-mobile-form-card" id="top-form-mobile">
+      <h2 class="lps-s2-mobile-form-title">Request A FREE Estimate!</h2>
+      <div class="lps-form-slot">
+        <form class="lps-s2-ph-form" onsubmit="return false;">
+          <input type="text" placeholder="FIRST NAME">
+          <input type="text" placeholder="LAST NAME">
+          <select><option>TYPE OF SERVICE</option></select>
+          <input type="text" placeholder="CITY">
+          <input type="tel" placeholder="PHONE NUMBER">
+          <button type="button" class="lps-s2-ph-submit">Request A Call Back</button>
+          <div class="lps-s2-form-fineprint">100% Free. No Obligation. No Card Required.</div>
+        </form>
+      </div>
+      <div class="lps-s2-form-trust">
+        <div><i class="fa-solid fa-shield-halved"></i><span>Licensed</span></div>
+        <div><i class="fa-solid fa-house-circle-check"></i><span>Insured</span></div>
+        <div><i class="fa-solid fa-trophy"></i><span>BBB A+</span></div>
+      </div>
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,326 @@
+<!-- ================================================== -->
+<!-- SECTION 1: TOP HEADER BAR                          -->
+<!-- Source: section-gOy58KawXz (desktop) /             -->
+<!--         section-KqGO_Imz_ (mobile)                 -->
+<!-- ================================================== -->
+<!-- NOTE: This site has parallel desktop/mobile DOMs  -->
+<!-- with completely different content per viewport.   -->
+<!-- We use display:none to swap between two layouts.  -->
+<!-- ================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+  /* ---------- SCOPED RESET ---------- */
+  .lps-s1, .lps-s1 * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  .lps-s1 img { display: block; max-width: 100%; }
+  .lps-s1 a { text-decoration: none; color: inherit; }
+
+  /* ---------- DESKTOP wrapper ---------- */
+  .lps-s1 {
+    width: 100%;
+    background: #ffffff;
+  }
+
+  /* ============================================
+     TOP REVIEW BAR (above header) — 4.9 stars + 1,000+ reviews
+     ============================================ */
+  .lps-s1-topbar {
+    background: #038435;
+    color: #ffffff;
+    text-align: center;
+    padding: 8px 15px;
+  }
+  .lps-s1-topbar-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    line-height: 1;
+  }
+  .lps-s1-topbar .rating {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .lps-s1-topbar .stars {
+    display: inline-flex;
+    gap: 2px;
+  }
+  .lps-s1-topbar .stars span {
+    color: #FBBF24;
+    font-size: 20px;
+  }
+  .lps-s1-topbar em {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  /* ============================================
+     DESKTOP HEADER — logo (left) + phone CTA (right)
+     ============================================ */
+  .lps-s1-desktop {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .lps-s1-desktop-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 70px;
+  }
+  .lps-s1-logo {
+    flex-shrink: 0;
+  }
+  .lps-s1-logo img {
+    width: 170px;
+    height: auto;
+    display: block;
+  }
+  /* Middle offer callout — clean 3-feature row with green icons */
+  .lps-s1-offer {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    padding: 0 20px;
+  }
+  .lps-s1-offer-feature {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1A2129;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .lps-s1-offer-feature i {
+    color: #038435;
+    font-size: 18px;
+  }
+  .lps-s1-offer-divider {
+    width: 1px;
+    height: 22px;
+    background: #d1d5db;
+  }
+  /* Right side: call label above the phone, phone wrapped in green border box */
+  .lps-s1-header-right {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .lps-s1-call-label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1A2129;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    text-align: center;
+    line-height: 1;
+  }
+  .lps-s1-phone-cta,
+  .lps-s1-phone-cta span {
+    color: #ffffff !important;
+  }
+  .lps-s1-phone-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    background: #F16625;
+    border: 2px solid #F16625;
+    border-radius: 6px;
+    padding: 12px 22px;
+    box-shadow: 0 4px 12px rgba(241,102,37,0.28);
+    transition: all 0.2s ease;
+    text-decoration: none;
+  }
+  .lps-s1-phone-cta:hover {
+    background: #038435;
+    border-color: #038435;
+    color: #ffffff !important;
+    box-shadow: 0 6px 16px rgba(3,132,53,0.35);
+  }
+  .lps-s1-phone-cta:hover i { color: #FBBF24; }
+  .lps-s1-phone-cta i { color: #FFEB3B; font-size: 24px; text-shadow: 0 1px 2px rgba(0,0,0,0.25); }
+
+  /* Hide mobile-only block on desktop */
+  .lps-s1-mobile { display: none; }
+
+  /* ============================================
+     MOBILE LAYOUT (≤480px) — logo + headline + orange phone CTA
+     section-KqGO_Imz_: 390×262
+     ============================================ */
+  @media (max-width: 900px) {
+    .lps-s1-offer { display: none; }
+  }
+  @media (max-width: 480px) {
+    .lps-s1-desktop { display: none; }
+    .lps-s1-topbar { padding: 8px 12px; }
+    .lps-s1-topbar .rating { font-size: 18px; }
+    .lps-s1-topbar .stars span { font-size: 18px; }
+    .lps-s1-topbar em { font-size: 16px; }
+    .lps-s1-mobile {
+      display: block;
+      padding: 12px 16px 18px;
+      text-align: center;
+    }
+    .lps-s1-mobile-logo {
+      padding: 4px 0;
+    }
+    .lps-s1-mobile-logo img {
+      width: 110px;
+      height: auto;
+      margin: 0 auto;
+    }
+    .lps-s1-mobile-headline {
+      font-family: 'Poppins', sans-serif;
+      font-size: 24px;
+      font-weight: 400;
+      color: #1A2129;
+      line-height: 1.3;
+      padding: 4px 0;
+      margin-bottom: 12px;
+    }
+    .lps-s1-mobile-headline strong { font-weight: 700; }
+    .lps-s1-mobile-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      background: #F16625;
+      color: #ffffff !important;
+      font-family: 'Poppins', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      padding: 16px 20px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      line-height: 1;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+      text-decoration: none !important;
+    }
+    .lps-s1-mobile-cta i { font-size: 22px; }
+    /* Sticky mobile call bar — fixed to TOP for max attention */
+    .lps-s1-sticky-call {
+      display: flex !important;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 9999;
+      background: #F16625;
+      color: #ffffff !important;
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 13px 20px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+      text-decoration: none;
+      line-height: 1;
+    }
+    .lps-s1-sticky-call i { font-size: 18px; }
+    body { padding-top: 50px; }
+  }
+  .lps-s1-sticky-call { display: none; }
+</style>
+
+<div class="lps-s1">
+
+  <!-- TOP REVIEW BAR -->
+  <div class="lps-s1-topbar">
+    <div class="lps-s1-topbar-inner">
+      <span class="rating">4.9 Star Rating</span>
+      <span class="stars">
+        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+      </span>
+      <em>(Over 250 reviews)</em>
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- DESKTOP version                               -->
+  <!-- ============================================ -->
+  <div class="lps-s1-desktop">
+    <div class="lps-s1-desktop-inner">
+
+      <div class="lps-s1-logo">
+        <img src="assets/images/gstp-logo.png" alt="George Salinas Tree Service">
+      </div>
+
+      <div class="lps-s1-offer">
+        <span class="lps-s1-offer-feature"><i class="fa-solid fa-bolt"></i> SAME-DAY SERVICE</span>
+        <span class="lps-s1-offer-divider"></span>
+        <span class="lps-s1-offer-feature"><i class="fa-solid fa-shield-halved"></i> LICENSED &amp; INSURED</span>
+        <span class="lps-s1-offer-divider"></span>
+        <span class="lps-s1-offer-feature"><i class="fa-solid fa-award"></i> 25+ YEARS</span>
+      </div>
+
+      <div class="lps-s1-header-right">
+        <div class="lps-s1-call-label">Call For A Free Estimate</div>
+        <a class="lps-s1-phone-cta" href="tel:9169999730">
+          <i class="fa-solid fa-phone"></i>
+          <span>(916) 999-9730</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- MOBILE version (different content)            -->
+  <!-- ============================================ -->
+  <div class="lps-s1-mobile">
+
+    <div class="lps-s1-mobile-logo">
+      <img src="assets/images/gstp-logo.png" alt="George Salinas Tree Service">
+    </div>
+
+    <h2 class="lps-s1-mobile-headline">
+      <strong>Same-Day</strong> Tree Service in <span class="dtr-city">Sacramento</span>
+    </h2>
+
+    <a class="lps-s1-mobile-cta" href="tel:9169999730">
+      <i class="fa-solid fa-phone-volume"></i>
+      <span>(916) 999-9730</span>
+    </a>
+
+  </div>
+
+  <!-- Sticky mobile call bar (mobile only) -->
+  <a class="lps-s1-sticky-call" href="tel:9169999730">
+    <i class="fa-solid fa-phone-volume"></i>
+    <span>TAP TO CALL (916) 999-9730</span>
+  </a>
+
+</div>

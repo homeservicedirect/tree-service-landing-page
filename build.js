@@ -1,0 +1,50 @@
+// Concatenates all section HTML files in /sections into a single static index.html
+// Run: node build.js
+
+const fs = require('fs');
+const path = require('path');
+
+const sectionsDir = path.join(__dirname, 'sections');
+const outFile = path.join(__dirname, 'index.html');
+
+if (!fs.existsSync(sectionsDir)) {
+  console.error('No sections/ folder found.');
+  process.exit(1);
+}
+
+const files = fs.readdirSync(sectionsDir)
+  .filter(f => f.startsWith('section-') && f.endsWith('.html'))
+  .sort();
+
+if (files.length === 0) {
+  console.log('No sections to build yet. Add files to sections/ then re-run.');
+}
+
+const blocks = files.map(f => {
+  const content = fs.readFileSync(path.join(sectionsDir, f), 'utf8');
+  return `<!-- ===== ${f} ===== -->\n${content}`;
+}).join('\n\n');
+
+const projectName = 'George Salinas Tree Service — Sacramento';
+
+const html = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${projectName} — Preview</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: #ffffff; overflow-x: hidden; }
+  </style>
+</head>
+<body>
+
+${blocks}
+
+</body>
+</html>
+`;
+
+fs.writeFileSync(outFile, html);
+console.log(`Built index.html from ${files.length} sections:`);
+files.forEach(f => console.log('  -', f));

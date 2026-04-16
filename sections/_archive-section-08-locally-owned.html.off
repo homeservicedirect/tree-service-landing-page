@@ -1,0 +1,114 @@
+<!-- ================================================== -->
+<!-- SECTION 8: Locally Owned + Map                      -->
+<!-- Source: section-k4tSV88PEV                          -->
+<!-- ================================================== -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Inter:wght@400&display=swap" rel="stylesheet">
+
+<style>
+  .lps-s8, .lps-s8 * { box-sizing: border-box; margin: 0; padding: 0; }
+  .lps-s8 img { display: block; max-width: 100%; }
+
+  .lps-s8 {
+    width: 100%;
+    background: #ffffff;
+    padding: 70px 0 70px;
+  }
+  .lps-s8-inner {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+  }
+  .lps-s8-eyebrow {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #038435;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+  }
+  .lps-s8-headline {
+    font-family: 'Poppins', sans-serif;
+    font-size: 44px;
+    font-weight: 700;
+    color: #1A2129;
+    line-height: 1.15;
+    margin-bottom: 22px;
+  }
+  .lps-s8-body {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #4a5568;
+    line-height: 1.55;
+    margin-bottom: 16px;
+  }
+  .lps-s8-cta {
+    display: inline-block;
+    margin-top: 20px;
+    background: #F16625;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    padding: 18px 50px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    line-height: 1.1;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+  }
+  .lps-s8-cta-spots {
+    display: block;
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 4px;
+    opacity: 0.95;
+  }
+  .lps-s8-fineprint {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 13px;
+    color: #6b7280;
+    margin-top: 12px;
+  }
+  .lps-s8-map img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  }
+
+  @media (max-width: 480px) {
+    .lps-s8 { padding: 40px 0; }
+    .lps-s8-inner { grid-template-columns: 1fr; gap: 28px; padding: 0 10px; }
+    .lps-s8-headline { font-size: 32px; }
+    .lps-s8-body { font-size: 17px; }
+    .lps-s8-cta { font-size: 18px; padding: 18px 30px; width: 100%; max-width: 360px; }
+  }
+</style>
+
+<div class="lps-s8">
+  <div class="lps-s8-inner">
+
+    <div class="lps-s8-text">
+      <div class="lps-s8-eyebrow">LOCALLY OWNED IN SACRAMENTO</div>
+      <h2 class="lps-s8-headline">Locally Owned And Operated For 25+ Years</h2>
+      <p class="lps-s8-body">George Salinas Tree Service is a locally-owned tree service with over 25+ years of experience caring for the natural landscape of communities in <span class="dtr-city">Sacramento</span>, California and surrounding areas.</p>
+      <p class="lps-s8-body">Our goal is to provide exceptional tree care services to all residential and commercial clients looking to maintain or improve the natural surroundings of their homes and businesses.</p>
+      <a class="lps-s8-cta" href="#top-form">
+        GET MY FREE ESTIMATE
+        <span class="lps-s8-cta-spots">Same-Day Service Available</span>
+      </a>
+    </div>
+
+    <div class="lps-s8-map">
+      <img src="assets/images/service-area-map.jpg" alt="George Salinas Tree Service — Sacramento service area map" loading="lazy">
+    </div>
+
+  </div>
+</div>
