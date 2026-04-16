@@ -1,0 +1,7 @@
+*.zip
+*.tar.gz
+*.b64
+node_modules/
+.env
+**/credentials.json
+**/token.json
